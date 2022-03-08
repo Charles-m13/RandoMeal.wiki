@@ -4,7 +4,6 @@ Utilisation de la gem **[wicked_pdf](https://github.com/mileszs/wicked_pdf)**
 
 **// class PlansController < ApplicationController //**
 
-# Exporter le menu en PDF
   def export
     # Affiche le menu de la semaine (aléatoire avec une limite de 5)
     @recipes = Recipe.order('RANDOM()').limit(5)
