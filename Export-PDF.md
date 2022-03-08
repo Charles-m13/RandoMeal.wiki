@@ -4,7 +4,7 @@ Utilisation de la gem **[wicked_pdf](https://github.com/mileszs/wicked_pdf)**
 
 **// class PlansController < ApplicationController //**
 
-  def export
+`  def export
     # Affiche le menu de la semaine (aléatoire avec une limite de 5)
     @recipes = Recipe.order('RANDOM()').limit(5)
     # Bouton export (gem WickedPdf)
@@ -20,8 +20,7 @@ Utilisation de la gem **[wicked_pdf](https://github.com/mileszs/wicked_pdf)**
         font_name: 'Arial',                                 # Police d'écritures
         margin: {top: 12, bottom: 12, left: 15, right: 12}  # Mise en page
       end
-    end
-  end
+    end`
 
 // app/views/plans/pdf.hmtl.erb //
 
