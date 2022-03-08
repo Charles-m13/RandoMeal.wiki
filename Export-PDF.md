@@ -1,5 +1,6 @@
 Possibilité d'extraire le menu généré aléatoirement au format PDF.
 Utilisation de la gem **[wicked_pdf](https://github.com/mileszs/wicked_pdf)**
+L'extraction permet d'avoir le **menu de la semaine des recettes (par jour)** & la liste de courses à effectuer
 
 1. **config/routes.rb**
 
