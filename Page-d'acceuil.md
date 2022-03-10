@@ -2,7 +2,8 @@
 
 Il s'agit d'un projet d'équipe de [Deborah](https://github.com/nitrambed), [Charles](https://github.com/Charles13131) et [Pierre](https://github.com/sirchamallow) réaliser lors du **Batch 818** au [Wagon Lyon](https://www.lewagon.com/fr/lyon).
 
-## Les fonctionnalitées majeures développées pour ce projet :
+## Fonctionnalitées
+Les fonctionnalitées majeures développées pour ce projet:
 
 * Scrapping data depuis un célèbre site de recettes français
 * [Export PDF](https://github.com/Charles13131/RandoMeal/wiki/Export-PDF) via une la gem WickedPDF
@@ -12,7 +13,7 @@ Il s'agit d'un projet d'équipe de [Deborah](https://github.com/nitrambed), [Cha
 * Un appui sur la **touche espace** du clavier qui permet de recharger des recettes dans chaque jour de la semaine
 * **Filtres** pour les recettes de la semaine (Végétarien, Vegan, Sans gluten, Thermomix)
 
-### Difficultés rencontrées :
+### Difficultés rencontrées
 Les difficultés rencontrées sur ce projet ont été multiples, de par l'approche de notre projet, la méthode CRUD n'a pas été mise en œuvre.
 
 Mais aussi gérer le :
