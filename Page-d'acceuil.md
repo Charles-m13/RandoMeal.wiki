@@ -14,6 +14,4 @@
 - JS...
 
 ### Powered by
-Ruby on Rails
-HTML, SCSS, JS
-Bootstrap and many gems !
+Ruby, Rails, HTML, SCSS, JS, Bootstrap and many gems !
