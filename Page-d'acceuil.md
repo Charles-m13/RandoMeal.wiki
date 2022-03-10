@@ -9,7 +9,8 @@
 * Bouton **Randomiser** (refresh des recettes sur les jours de semaine qui ne sont en statut bloqué"
 * **Filtres** pour les recettes de la semaine (Végétarien, Vegan, Sans gluten, Thermomix)
 
-### Les difficultés rencontrées sur ce projet :
+### Difficultés rencontrées :
+Les difficultés rencontrées sur ce projet 
 - CSS Custom
 - JS...
 
