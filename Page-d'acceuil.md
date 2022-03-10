@@ -1,7 +1,7 @@
 Bienvenue sur le _wiki _de **RandoMeal **!
 
-**Features développer **
-- Scrapping data
+Les fonctionnalités majeur développer pour ce projet
+- Scrapping data depuis un célèbre site de recette français
 - [Export PDF](https://github.com/Charles13131/RandoMeal/wiki/Export-PDF)
 - [Bouton "Je bloque"](https://github.com/Charles13131/RandoMeal/wiki/Bouton-%22Je-bloque%22)
 - [Compteur de personnes](https://github.com/Charles13131/RandoMeal/wiki/Compteur-de-personnes)
