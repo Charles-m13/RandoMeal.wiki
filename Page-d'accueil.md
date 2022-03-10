@@ -2,6 +2,8 @@
 
 Il s'agit d'un projet d'équipe de [Deborah](https://github.com/nitrambed), [Charles](https://github.com/Charles13131) et [Pierre](https://github.com/sirchamallow) réaliser lors du **Batch 818** au [Wagon Lyon](https://www.lewagon.com/fr/lyon).
 
+![Logo RandoMeal](http://www.randomeal.xyz/assets/logo_randomeal_ntypo-f920c5d43518187516af0850382c224a10f3e2e993c3313b3917bd4cd583ebfc.png)
+
 ## Fonctionnalitées
 Les fonctionnalitées majeures développées pour ce projet:
 
@@ -14,20 +16,18 @@ Les fonctionnalitées majeures développées pour ce projet:
 * **Filtres** pour les recettes de la semaine (Végétarien, Vegan, Sans gluten, Thermomix)
 
 ### Difficultés rencontrées
-Les difficultés rencontrées sur ce projet ont été multiples.
-De par l'approche de notre projet, la méthode CRUD n'a pas été mise en œuvre.
+Les difficultés rencontrées sur ce projet ont été multiples, dont notamment :
 
-Mais aussi gérer le :
-* CSS Custom
-* JS
-* Les conflits de git à gérer sur GitHub (inspection de code)
+* CSS Custom 👩‍🎨
+* JS 😵
+* De par l'approche de notre projet, la méthode CRUD n'a pas été mise en œuvre.
+* Les conflits de git 😱 à gérer sur GitHub (inspection de code)
 
 ### Nom de domaine
-L'achat du nom de domaine a été réalisé sur Namecheap.
-Le critère principal de l'extension fut le prix. Le **.xyz** était le moins cher.
+L'achat du nom de domaine a été réalisé sur [Namecheap](https://www.namecheap.com/). Le critère principal de l'extension fut le prix. Le **.xyz** était le moins cher. L'URL pour accéder au site : [http://www.randomeal.xyz](http://www.randomeal.xyz).
 
 ### Déploiement
-Le déploiement a été effectué sur Heroku (une instance Heroku-20).
+Le déploiement a été effectué sur [Heroku](https://www.heroku.com) (une instance Heroku-20, région 🇪🇺).
 
 ### Powered by
 * Ruby, Rails, PostgreSQL, HTML, SCSS, JS, Bootstrap and many gems !
@@ -36,4 +36,4 @@ Le déploiement a été effectué sur Heroku (une instance Heroku-20).
 ### Retour d'expériences
 * Projet fun, effet Waouh!, travail en équipe.
 * Les joies des conflits Git/Merge/Conflits qui vire au plat de spaghetti.
-* Le Staff du Wagon au top, pour leurs aides & assistances (merci à Joseph, Jean-Romain, Samuel, Alexandre)
+* Le Staff du Wagon au top, pour leurs aides & assistances (merci à Joseph, Jean-Romain, Samuel, Alexandre)😱😵👩‍🎨
