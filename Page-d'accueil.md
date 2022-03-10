@@ -2,7 +2,7 @@
 
 Il s'agit d'un projet d'équipe de [Deborah](https://github.com/nitrambed), [Charles](https://github.com/Charles13131) et [Pierre](https://github.com/sirchamallow) réaliser lors du **Batch 818** au [Wagon Lyon](https://www.lewagon.com/fr/lyon).
 
-![Logo RandoMeal](http://www.randomeal.xyz/assets/logo_randomeal_ntypo-f920c5d43518187516af0850382c224a10f3e2e993c3313b3917bd4cd583ebfc.png)
+![randomeal_banniere](https://user-images.githubusercontent.com/16926444/157692625-d8dbe692-1e6a-4056-a22a-47e28322d46e.png)
 
 ## Fonctionnalitées
 Les fonctionnalitées majeures développées pour ce projet:
