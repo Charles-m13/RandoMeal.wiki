@@ -14,7 +14,8 @@ Les fonctionnalitées majeures développées pour ce projet:
 * **Filtres** pour les recettes de la semaine (Végétarien, Vegan, Sans gluten, Thermomix)
 
 ### Difficultés rencontrées
-Les difficultés rencontrées sur ce projet ont été multiples, de par l'approche de notre projet, la méthode CRUD n'a pas été mise en œuvre.
+Les difficultés rencontrées sur ce projet ont été multiples.
+De par l'approche de notre projet, la méthode CRUD n'a pas été mise en œuvre.
 
 Mais aussi gérer le :
 * CSS Custom
