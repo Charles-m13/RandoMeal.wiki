@@ -1,4 +1,4 @@
-Wiki RandoMeal!
+# Wiki RandoMeal!
 
 Il s'agit d'un projet d'équipe de [Deborah](https://github.com/nitrambed), [Charles](https://github.com/Charles13131) et [Pierre](https://github.com/sirchamallow) réaliser lors du **Batch 818** au [Wagon Lyon](https://www.lewagon.com/fr/lyon).
 
