@@ -36,7 +36,7 @@ Le déploiement a été effectué sur [Heroku](https://www.heroku.com) (une inst
 * Gestion de projet : [GitHub Projects](https://github.com/Charles13131/RandoMeal/projects/1)
 * Projet : Ruby, Rails, PostgreSQL, HTML, SCSS, JS, Bootstrap and many gems !
 * OS lovers : with many laptops on Linux, MacOS, Windows11 🤠
-* Built on VScode
+* Built on VScode 
 
 ### Retour d'expériences
 * Projet fun, effet Waouh! 😍, travail en équipe.
