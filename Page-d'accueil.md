@@ -11,7 +11,7 @@ Il s'agit d'un projet d'équipe de [Deborah](https://github.com/nitrambed), [Cha
 ## Fonctionnalités
 Les fonctionnalités majeures développées pour ce projet:
 
-* Scrapping data depuis un célèbre site de recettes français
+* Scrapping de données (recettes, temps de préparation et ingrédients) depuis un célèbre site de recettes français ;)
 * [Export PDF](https://github.com/Charles13131/RandoMeal/wiki/Export-PDF) via une la gem WickedPDF
 * [Bouton "Je bloque"](https://github.com/Charles13131/RandoMeal/wiki/Bouton-%22Je-bloque%22)
 * [Compteur de personnes](https://github.com/Charles13131/RandoMeal/wiki/Compteur-de-personnes)
