@@ -17,7 +17,7 @@ Les fonctionnalités majeures développées pour ce projet:
 * [Compteur de personnes](https://github.com/Charles13131/RandoMeal/wiki/Compteur-de-personnes)
 * Bouton **Randomiser** (refresh des recettes sur les jours de semaine qui ne sont en statut bloqué"
 * Un appui sur la **touche espace** du clavier qui permet de recharger des recettes dans chaque jour de la semaine
-* **Filtres** pour les recettes de la semaine (Végétarien, Vegan, Sans gluten, Thermomix)
+* [Filtres](https://github.com/Charles13131/RandoMeal/wiki/Filtres) pour les recettes de la semaine (Végétarien, Vegan, Sans gluten, Thermomix)
 * Page [404](https://randomeal818.herokuapp.com/404.html) et [500](https://randomeal818.herokuapp.com/404.html) custom
 
 ## Difficultés rencontrées
