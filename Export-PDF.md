@@ -3,7 +3,7 @@ Possibilité d'extraire le menu généré aléatoirement au format PDF.
 Utilisation de la gem **[Wicked_PDF](https://github.com/mileszs/wicked_pdf)**
 L'export permet d'avoir le **menu de la semaine des recettes (par jour)** & la liste de courses.
 
-## Méthode
+## Mis en place
 
 1. Ajout de la route `get :export` (config/routes.rb)
 2. Création d'une méthode def/export dans le PlansController (app/controllers/plans_controllers.rb) avec les différents paramètres.
