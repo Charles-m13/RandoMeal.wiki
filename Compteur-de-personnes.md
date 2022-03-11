@@ -1,6 +1,6 @@
 Il est également possible de modifier le **nombre de personnes** sur chaque recette de la page menu de la semaine.
-En modifiant le nombre de personnes, cela modifie les quantités des ingrédients de la recette du jour.<br/>;
-<br/>;
+En modifiant le nombre de personnes, cela modifie les quantités des ingrédients de la recette du jour.<br/>
+<br/>
 _N.B :_ le bouton export tient compte de la modification de la valeur et l'affiche dans le fichier PDF.
 
 ## Fonctionnement
