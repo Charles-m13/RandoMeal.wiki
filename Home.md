@@ -40,9 +40,10 @@ Le déploiement a été effectué sur [Heroku](https://www.heroku.com) (une inst
 * Gestion de projet : [GitHub Projects](https://github.com/Charles13131/RandoMeal/projects/1)
 * Projet : Ruby, Rails, PostgreSQL, HTML, SCSS, JS, Bootstrap and many gems !
 * OS lovers : with many laptops on Linux, MacOS, Windows11 🤠
-* Built on VScode 
+* Built on VScode
 
-`<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="87" height="20" role="img" aria-label="RubyGems"><title>RubyGems</title><g shape-rendering="crispEdges"><rect width="0" height="20" fill="#555"/><rect x="0" width="87" height="20" fill="#e9573f"/></g><g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="110"><image x="5" y="3" width="14" height="14" xlink:href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPlJ1Ynk8L3RpdGxlPjxwYXRoIGQ9Ik0yMC4xNTYuMDgzYzMuMDMzLjUyNSAzLjg5MyAyLjU5OCAzLjgyOSA0Ljc3TDI0IDQuODIyIDIyLjYzNSAyMi43MSA0Ljg5IDIzLjkyNmguMDE2QzMuNDMzIDIzLjg2NC4xNSAyMy43MjkgMCAxOS4xMzlsMS42NDUtMyAyLjgxOSA2LjU4Ni41MDMgMS4xNzIgMi44MDUtOS4xNDQtLjAzLjAwNy4wMTYtLjAzIDkuMjU1IDIuOTU2LTEuMzk2LTUuNDMxLS45OS0zLjkgOC44Mi0uNTY5LS42MTUtLjUxTDE2LjUgMi4xMTQgMjAuMTU5LjA3M2wtLjAwMy4wMXpNMCAxOS4wODl6TTUuMTMgNS4wNzNjMy41NjEtMy41MzMgOC4xNTctNS42MjEgOS45MjItMy44NCAxLjc2MiAxLjc3Ny0uMTA1IDYuMTA1LTMuNjczIDkuNjM2LTMuNTYzIDMuNTMyLTguMTAzIDUuNzM0LTkuODY0IDMuOTU3LTEuNzY2LTEuNzc3LjA0NS02LjIxNyAzLjYxMi05Ljc1bC4wMDMtLjAwM3oiLz48L3N2Zz4="/><text x="525" y="140" transform="scale(.1)" fill="#fff" textLength="590">RubyGems</text></g></svg>`
+![68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2d5275627947656d732d4539353733463f7374796c653d666c61742d737175617265266c6f676f3d72756279266c6f676f436f6c6f723d7768697465 (1)](https://user-images.githubusercontent.com/16926444/157884319-d5cec482-3831-4417-bee9-25df6718a073.svg)
+
 
 ## Retour d'expériences
 * Projet fun, effet Waouh! 😍, travail en équipe.
