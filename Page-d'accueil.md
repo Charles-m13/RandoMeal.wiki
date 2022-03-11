@@ -3,8 +3,8 @@
 Il s'agit d'un projet d'équipe de [Deborah](https://github.com/nitrambed), [Charles](https://github.com/Charles13131) et [Pierre](https://github.com/sirchamallow) réaliser lors du **Batch 818** au [Wagon Lyon](https://www.lewagon.com/fr/lyon).
 
 **Le pitch :** avec **Randomeal**, gagner du temps et de l'argent avec vos repas !
-* Trouvez l'inspiration des idées de recettes pour tous les soirs de la semaine
-* et exportez votre liste de courses pour la semaine (format PDF)
+* Trouvez l'inspiration des idées de recettes pour tous les soirs de la semaine...
+* ... et exportez votre liste de courses pour la semaine (format PDF)
 
 ![randomeal_banniere](https://user-images.githubusercontent.com/16926444/157692625-d8dbe692-1e6a-4056-a22a-47e28322d46e.png)
 
