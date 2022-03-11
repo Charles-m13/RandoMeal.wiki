@@ -21,6 +21,7 @@ Les difficultés rencontrées sur ce projet ont été multiples, dont notamment 
 
 * CSS Custom 👩‍🎨
 * JS 😵
+* Les erreurs de typos 😅
 * De par l'approche de notre projet, la méthode CRUD n'a pas été mise en œuvre.
 * Les conflits de git 😱 à gérer sur GitHub (inspection de code 🕵️‍♂️)
 
@@ -28,15 +29,16 @@ Les difficultés rencontrées sur ce projet ont été multiples, dont notamment 
 L'achat du nom de domaine a été réalisé sur [Namecheap](https://www.namecheap.com/). Le critère principal de l'extension fut le prix. Le **.xyz** était le moins cher. L'URL pour accéder au site : [http://www.randomeal.xyz](http://www.randomeal.xyz).
 
 ### Déploiement
-Le déploiement a été effectué sur [Heroku](https://www.heroku.com) (une instance Heroku-20, région 🇪🇺).
+Le déploiement a été effectué sur [Heroku](https://www.heroku.com) (une instance Heroku-20, région 🇪🇺 ).
 
 ### Powered by
-* Avant-projet : [Figma](https://www.figma.com/file/mP8pgWh2xDvEY8GA7TEqhs/Rando-Meal?node-id=3%3A71), [Coolors](https://coolors.co/1f6636-298d3e-d5d6aa-f58617-db5a42)
+* Avant-projet : [Figma](https://www.figma.com/file/mP8pgWh2xDvEY8GA7TEqhs/Rando-Meal?node-id=3%3A71), [Coolors](https://coolors.co/1f6636-298d3e-d5d6aa-f58617-db5a42), [Whimsical](https://whimsical.com/rando-meal-JeWZ1SixrDrH9nQtyk6DqX).
 * Gestion de projet : [GitHub Projects](https://github.com/Charles13131/RandoMeal/projects/1)
 * Projet : Ruby, Rails, PostgreSQL, HTML, SCSS, JS, Bootstrap and many gems !
-* Matériel : with many laptops on Linux, MacOS, Windows11 🤠
+* OS lovers : with many laptops on Linux, MacOS, Windows11 🤠
+* Built on VScode
 
 ### Retour d'expériences
 * Projet fun, effet Waouh! 😍, travail en équipe.
 * Les joies des conflits Git/Merge/Conflits qui vire au plat de spaghetti 🍝.
-* Le Staff du Wagon au top, pour leurs aides & assistances (merci à Joseph, Jean-Romain, Samuel, Alexandre)😱😵👩‍🎨😍🍝
+* Le Staff du Wagon au top 🤗, pour leurs aides & assistances (merci à Joseph, Jean-Romain, Samuel, Alexandre)
