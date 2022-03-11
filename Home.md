@@ -33,17 +33,14 @@ Les difficultés rencontrées sur ce projet ont été multiples, dont notamment 
 L'achat du nom de domaine a été réalisé sur [Namecheap](https://www.namecheap.com/). Le critère principal de l'extension fut le prix. Le **.xyz** était le moins cher. L'URL pour accéder au site : [http://www.randomeal.xyz](http://www.randomeal.xyz).
 
 ## Déploiement
-Le déploiement a été effectué sur [Heroku](https://www.heroku.com) (une instance Heroku-20, région 🇪🇺 ).
+Le déploiement a été effectué sur ![heroku](https://user-images.githubusercontent.com/16926444/157885466-b452631c-1e9b-47b5-8f89-5efd50af5c22.svg) (une instance Heroku-20, région 🇪🇺 ).
 
 ## Powered by
 * Avant-projet : [Figma](https://www.figma.com/file/mP8pgWh2xDvEY8GA7TEqhs/Rando-Meal?node-id=3%3A71), [Coolors](https://coolors.co/1f6636-298d3e-d5d6aa-f58617-db5a42), [Whimsical](https://whimsical.com/rando-meal-JeWZ1SixrDrH9nQtyk6DqX).
-* Gestion de projet : [GitHub Projects](https://github.com/Charles13131/RandoMeal/projects/1)
-* Projet : Ruby, Rails, PostgreSQL, HTML, SCSS, JS, Bootstrap and many gems !
+* Gestion de projet : ![git](https://user-images.githubusercontent.com/16926444/157885470-ad6f6dc6-15d5-4463-9457-beeec937b869.svg) & [GitHub Projects](https://github.com/Charles13131/RandoMeal/projects/1)
+* Projet : ![ruby](https://user-images.githubusercontent.com/16926444/157885479-ea683b9a-ee37-4d4d-b35f-d86e8da63237.svg), ![rails](https://user-images.githubusercontent.com/16926444/157885478-2327704e-878c-4cb3-94fa-01441ff53c72.svg), ![postegresql](https://user-images.githubusercontent.com/16926444/157885468-bc4cb26d-46d3-4ce6-ba16-3dca5636c72b.svg), ![html5](https://user-images.githubusercontent.com/16926444/157885471-df891335-b05d-4c8f-a683-ad2d29227b43.svg), ![sass](https://user-images.githubusercontent.com/16926444/157885464-fd3cfbc5-50b4-46ae-8b3c-acf712075e5e.svg), ![rubygems](https://user-images.githubusercontent.com/16926444/157885475-c635abbd-ff17-418f-976f-581df731b516.svg), JS and Bootstrap !
 * OS lovers : with many laptops on Linux, MacOS, Windows11 🤠
-* Built on VScode
-
-![68747470733a2f2f696d672e736869656c64732e696f2f62616467652f2d5275627947656d732d4539353733463f7374796c653d666c61742d737175617265266c6f676f3d72756279266c6f676f436f6c6f723d7768697465 (1)](https://user-images.githubusercontent.com/16926444/157884319-d5cec482-3831-4417-bee9-25df6718a073.svg)
-
+* Built on ![visualstudio](https://user-images.githubusercontent.com/16926444/157885473-0f99df6f-ccad-414c-b36d-06921cc669d2.svg)
 
 ## Retour d'expériences
 * Projet fun, effet Waouh! 😍, travail en équipe.
