@@ -1,5 +1,7 @@
-Pour pouvoir **exporter votre menu** en PDF, la condition requise est d'avoir verrouillé une recette sur chaque jour de la semaine. C'est le bouton "**Je bloque**". 
+Pour pouvoir **exporter votre menu** en PDF, la condition requise est d'avoir verrouillé une recette sur chaque jour de la semaine. C'est le bouton "**Je bloque**".
+
 Le compteur verrouille ainsi le choix de la recette du jour l'utilisateur (tout comme le compteur de personnes).
+
 En plus du bouton, **un compteur de verrouillage** calcule le nombre de recettes restantes pour pouvoir afficher le bouton export.
 
 ## Avant sélection
