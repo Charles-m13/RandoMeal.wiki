@@ -12,7 +12,7 @@ L'export permet d'avoir le **menu de la semaine des recettes (par jour)** & la l
 
 ## Screenshots
 
-### Le menu de la semaine
+### Menu de la semaine
 ![pdf-1](https://user-images.githubusercontent.com/16926444/157265528-5b2c63e2-e47a-4501-98b0-dc83279de82d.png)
 ### Liste de courses
 ![pdf-2](https://user-images.githubusercontent.com/16926444/157265703-7aa8c603-af31-4eb2-bf4e-d93dc3a2b792.png)
