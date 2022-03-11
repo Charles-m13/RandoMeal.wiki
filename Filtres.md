@@ -2,10 +2,10 @@ Il est possible de filtrer les recettes sur le menu de la semaine.</br>
 </br>
 
 ## Fonctionnement
-Design est en CSS (custom)
-Les filtres fonctionnent en JS
-Le rendu des nouvelles recettes sur le front est fait dans le back en ruby
-La valeur est stockée dans le cookie session de l'utilisateur
+* Design est en CSS (custom)
+* Les filtres fonctionnent en JS
+* Le rendu des nouvelles recettes sur le front est fait dans le back en ruby
+* La valeur est stockée dans le cookie session de l'utilisateur
 
 ## Filtres
 De base le comportement est un jeu de menu de recette, générer de manière aléatoire.</br>
