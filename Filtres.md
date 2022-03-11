@@ -22,5 +22,3 @@ Ensuite 5 choix possibles pour personnaliser le menu.
 
 ### Thermomix
 ![thermomix](https://user-images.githubusercontent.com/16926444/157889571-65385acf-45fb-405e-b532-d7566c10d3a8.png)
-
-![twitter](https://user-images.githubusercontent.com/16926444/157891424-81192f3d-79eb-4326-981d-9f0dc81f08a4.svg)
